@@ -72,6 +72,10 @@ If the goal is not met, contributors can claim a refund.
 
 # High-Level Overview:
 Teaches decentralized fundraising.
+# OUTPUT:
+<img width="1501" height="885" alt="image" src="https://github.com/user-attachments/assets/5c7148e3-5bc8-438c-9465-2e7eddeadbc9" />
+
+<img width="1502" height="880" alt="image" src="https://github.com/user-attachments/assets/9e1c557e-60ea-4211-a40b-1a36c00621d2" />
 
 
 Avoids fraud by ensuring funds are only transferred if the goal is met.
